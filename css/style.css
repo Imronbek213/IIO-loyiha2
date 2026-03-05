@@ -1,0 +1,135 @@
+@import url(https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100;200;300;400;500;600;800;900&display=swap);
+
+:root {
+    --blue1: #202C36;
+    --blue2: #2B3844;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito Sans', sans-serif;
+    text-decoration:none;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--blue1);
+}
+
+header nav {
+    display: flex;
+    padding: 23px 45px;
+    justify-content: space-between;
+    background-color: var(--blue2);
+}
+
+header nav h2 {
+    font-size: 24px;
+    color: white;
+    font-weight: 800;
+}
+
+header nav .mode {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+header nav .mode i,
+header nav .mode span {
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+}
+
+header form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 45px;
+}
+
+header form .search-input{
+    position: relative;
+    color:white;
+}
+
+header form .search-input i {
+    position: absolute;
+    left: 32px;
+    top: 19px;
+    color:white;
+}
+
+header form .search-input input {
+    width: 480px;
+    height: 56px;
+    padding-left: 74px;
+    font-size: 15px;
+    background-color: var(--blue2);
+    border: none;
+    border-radius: 5px;
+    outline:none;
+    color:white;
+}
+header form select{
+    height:56px;
+    background-color:var(--blue2);
+    border:none;
+    outline:none;
+    color:white;
+    padding:0px 24px;
+    font-size:15px;
+    border-radius:5px;
+}
+main{
+    padding: 0px 45px 45px 45px;
+}
+.cards{
+    display: flex;
+    flex-wrap:wrap;
+    gap:40px;
+}
+.cards .card{
+    width:270px;
+    height: 370px;
+    background-color:var(--blue2);
+    border-radius:5px;
+    border:none;
+    color:white;
+}
+.cards .card img{
+    width: 100%;
+    border-radius:4px 4px 0px 0px;
+}
+.cards .card .card-content{
+    padding: 24px;
+}
+.cards .card .card-content h3{
+    margin-bottom:16px;
+}
+.cards .card .card-content p{
+    margin-bottom:8px;
+}
+.cards .card .card-content p span{
+    font-weight:600;
+    margin-right: 5px;
+}
+@media(max-width:480px) {
+    header form{
+        flex-direction: column;
+        gap:45px;
+    }
+    header form .search-input{
+        width: 100% !important;
+    }
+    header form input{
+        width: 100% !important;
+    }
+    main .cards{
+        justify-content: center;
+    }
+}
